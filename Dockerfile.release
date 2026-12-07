@@ -4,7 +4,7 @@
 # GoReleaser hands docker a temp context containing only this Dockerfile and
 # the prebuilt binaries, so this file just layers the server binary onto
 # alpine. Keep user/ports/healthcheck in sync with Dockerfile.server.
-FROM alpine:3.24
+FROM alpine:3.25
 RUN apk add --no-cache wget ca-certificates tini && adduser -D -u 10001 beacon \
     && mkdir -p /data \
     && chown beacon:beacon /data
